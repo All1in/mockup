@@ -21,7 +21,7 @@
 
 services:
   mongo:
-    image: mongo:7@sha256:444d798458e5aa40f3667230a9c631974fa169c32ae4a2d924658ac72b753122
+    image: mongo:7@sha256:3210401160ca092340cc794e2c26a428032b9b7b17cefc96a7e347d894bb1e02
     ports:
       - '127.0.0.1:27017:27017'
     volumes:
